@@ -1,0 +1,33 @@
+JAVA DEVELOPER INTERNSHIP – TASK 1 
+
+■ Interview Questions & Answers
+
+1. What is method overloading?
+Method overloading allows multiple methods with the same name but different parameters in a class. It improves code readability and flexibility.
+
+​2. How do you handle divide-by-zero?
+By checking if the denominator is zero before performing division. If it is zero, display an error message instead of performing the operation.
+
+​3. Difference between == and .equals()?
+'==' compares references (memory addresses), while '.equals()' compares the actual content of objects (like strings).
+
+​4. What are the basic data types in Java?
+byte, short, int, long, float, double, char, boolean.
+
+​5. How is Scanner used for input?
+Scanner reads input from the user using methods like nextInt(), nextDouble(), nextLine(), etc.  
+
+​6. Explain the role of a loop.
+Loops are used to execute a block of code multiple times until a specific condition is met.  
+
+​7. Difference between while and for loop?
+A while loop is used when the number of iterations is unknown; a for loop is used when it is known or count-based.  
+
+​8. What is the JVM?
+The Java Virtual Machine executes Java bytecode, making Java platform-independent.  
+
+​9. How is Java platform-independent?
+Java code is compiled into bytecode that can run on any system with a JVM.  
+
+​10. How do you debug a Java program?
+By using print statements, breakpoints, and IDE debuggers to trace variable values and control flow.  
